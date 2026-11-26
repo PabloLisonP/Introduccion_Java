@@ -120,7 +120,7 @@ public class Entornos_proyectoEntero {
             // BREAKPOINT
             // Simula un punto de ruptura: el programa "se para" cuando se cumple una condición
             // En este caso, cuando el total supera 12
-            if (total > 12) {
+            if (total > 15) {
 
                 System.out.println("[BREAKPOINT] total="
                         + total + " supera 12");
@@ -128,7 +128,7 @@ public class Entornos_proyectoEntero {
                 // MODIFICAR VARIABLE
                 // En un debugger real podrías cambiar el valor de una variable mientras está parado
                 // Aquí lo forzamos a 12 (el límite)
-                total = 12;
+                total = 15;
 
                 // WATCH
                 // Un watch es "vigilar" una variable
