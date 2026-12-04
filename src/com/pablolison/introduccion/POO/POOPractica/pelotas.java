@@ -39,16 +39,27 @@ class tienda{
         return total;
     }
 
-
+public int getNumero(){
+    return numero;
 }
-
-
-
+}
 public class pelotas {
     public static void main(String[] args) {
-    Producto[] productos={
-        new Producto("Bufanda",35),
-        new Producto("Gorra",12)
+    tienda miTienda=new tienda();
+        Producto[] productos={
+
+        new Producto("Bufanda",15),
+        new Producto("Gorra",12),
+        new Producto("Balon Firmado", 40),
+        new Producto("Llavero",3)
     };
-    valorTotal(total);
+    
+
+    for(int i = 0;i< productos.length;i++){
+        if(miTienda.exponer(productos[i])){
+            System.out.println("Expuesto: "+ productos[i].getNombre() + " cuesta"+ productos[i].getPrecio() );
+        }else{
+            System.out.println("Vitrina llena: no cabe " + productos[i].getNombre());
+        }
+    }System.out.println("Valor total: " + miTienda.valorTotal() + " euros en " + miTienda.getNumero() + " productos.");
 }}
